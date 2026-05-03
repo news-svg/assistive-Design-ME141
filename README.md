@@ -1,0 +1,1 @@
+This is the firmware for the SafeNav wearable vest, part of the Safe Navigation assistive system for visually impaired users. The vest receives navigation commands from the SafeNav phone app over Bluetooth Low Energy (BLE) and provides haptic and audio feedback through vibration motors and a passive buzzer.
